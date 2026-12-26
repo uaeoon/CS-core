@@ -84,7 +84,7 @@ CS-core/
 ### Commit Message
 
 ```text
-[주차] 작업 내용
+[n주차] 작업 내용
 ```
 
 예시
